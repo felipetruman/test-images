@@ -49,7 +49,7 @@
         <dependency>
             <groupId>io.projectreactor.netty</groupId>
             <artifactId>reactor-netty-core</artifactId>
-            <version>1.0.7</version>
+            <version>1.0.39</version>
         </dependency>
         <dependency>
             <groupId>org.sonarsource.python</groupId>
@@ -94,7 +94,7 @@
         <dependency>
             <groupId>io.minio</groupId>
             <artifactId>minio</artifactId>
-            <version>8.4.0</version>
+            <version>8.6.0</version>
         </dependency>
         <dependency>
             <groupId>org.apache.maven.shared</groupId>
